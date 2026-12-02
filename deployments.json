@@ -1,0 +1,842 @@
+{
+ "org": "carma-dev-deployments",
+ "source": "cismet/carma",
+ "deployments": [
+  {
+   "repo": "topicmaps-baederkarte-wuppertal",
+   "project": "baederkarte",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-baederkarte-wuppertal/",
+   "deployed": {
+    "at": "2026-11-26T19:57:05Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/baederkarte",
+    "url": "https://digital-twin-wuppertal-live.github.io/baederkarte/",
+    "deployed": {
+     "at": "2025-10-31T10:09:01Z",
+     "commit": "160b8424bb8bccc8acf940bb537699ec7e67f857",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "belis-desktop",
+   "project": "belis-desktop",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/belis-desktop/",
+   "deployed": {
+    "at": "2026-12-01T11:20:20Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/belis-desktop",
+    "url": "https://digital-twin-wuppertal-live.github.io/belis-desktop/",
+    "deployed": {
+     "at": "2026-10-15T14:34:09Z",
+     "commit": "bccee543a2724875159eb699b07c74cb1c8112aa",
+     "title": "add option for marker from url"
+    }
+   }
+  },
+  {
+   "repo": "belis-online",
+   "project": "belis-online",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/belis-online/",
+   "deployed": {
+    "at": "2026-11-27T13:14:46Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "topicmaps-bplan-auskunft-wuppertal",
+   "project": "bplan-auskunft",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-bplan-auskunft-wuppertal/",
+   "deployed": {
+    "at": "2026-11-26T19:49:05Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/bplan-auskunft",
+    "url": "https://digital-twin-wuppertal-live.github.io/bplan-auskunft/",
+    "deployed": {
+     "at": "2026-07-07T06:43:38Z",
+     "commit": "f093182440b900c9c296024489e8267f4fd3ab0f",
+     "title": "update infobox headers"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-e-auto-ladestationen-wuppertal",
+   "project": "e-auto-ladestation",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-e-auto-ladestationen-wuppertal/",
+   "deployed": {
+    "at": "2026-11-27T13:15:56Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/elektromobilitaet",
+    "url": "https://digital-twin-wuppertal-live.github.io/elektromobilitaet/",
+    "deployed": {
+     "at": "2025-11-17T13:48:49Z",
+     "commit": "cb13e69252cdb9600a7c4b8e9de94aaa472be9bf",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-e-bikes",
+   "project": "e-bikes",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-e-bikes/",
+   "deployed": {
+    "at": "2026-11-30T15:21:12Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/ebikes",
+    "url": "https://digital-twin-wuppertal-live.github.io/ebikes/",
+    "deployed": {
+     "at": "2025-11-17T13:53:28Z",
+     "commit": "5071374df4b663d0060ae79d4ff28dad64c1bbf2",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-ehrenamtskarte-wuppertal",
+   "project": "ehrenamtskarte",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-ehrenamtskarte-wuppertal/",
+   "deployed": {
+    "at": "2026-11-27T13:13:19Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/ehrenamtskarte",
+    "url": null,
+    "deployed": null
+   }
+  },
+  {
+   "repo": "floodingmap-wuppertal",
+   "project": "floodingmap-wuppertal",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
+   "deployed": {
+    "at": "2026-12-01T11:15:37Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/floodingmap",
+    "url": "https://digital-twin-wuppertal-live.github.io/floodingmap/",
+    "deployed": {
+     "at": "2026-05-12T16:26:05Z",
+     "commit": "d568822bcbca59e6c9ca507c6023e7275b948366",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "fnp-inspektor-wuppertal",
+   "project": "fnp-inspektor",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/fnp-inspektor-wuppertal/",
+   "deployed": {
+    "at": "2026-11-26T19:55:44Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/fnp-inspektor",
+    "url": "https://digital-twin-wuppertal-live.github.io/fnp-inspektor/",
+    "deployed": {
+     "at": "2026-06-17T09:31:23Z",
+     "commit": "50fa83fdbb0bc646f82a034e8a316729e17defc6",
+     "title": "fix(fnp-inspektor): tolerate missing document meta.json instead of crashing"
+    }
+   }
+  },
+  {
+   "repo": "generic-topicmap",
+   "project": "generic-topicmap",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/generic-topicmap/",
+   "deployed": {
+    "at": "2026-12-01T11:17:36Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/generic-topicmap",
+    "url": "https://digital-twin-wuppertal-live.github.io/generic-topicmap/",
+    "deployed": {
+     "at": "2026-04-07T10:35:50Z",
+     "commit": "66464ee1a63b5ac97115e229f4f7827a22869f0a",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "geoportal",
+   "project": "geoportal",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/geoportal/",
+   "deployed": {
+    "at": "2026-12-01T11:19:47Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/geoportal",
+    "url": "https://digital-twin-wuppertal-live.github.io/geoportal/",
+    "deployed": {
+     "at": "2026-11-25T09:32:00Z",
+     "commit": "4dc3f986d111af01e4ea528bdc7199f512c7e55f",
+     "title": "show vector style links"
+    }
+   }
+  },
+  {
+   "repo": "geoportal-stable",
+   "project": "geoportal",
+   "target": "stable",
+   "url": "https://carma-dev-deployments.github.io/geoportal-stable/",
+   "deployed": {
+    "at": "2026-11-17T14:05:53Z",
+    "commit": "dfe7c54475f4a72b00bd199f12bf21df3e024a1e",
+    "title": "relay follower: take the presenter's traffic offset"
+   },
+   "live": null
+  },
+  {
+   "repo": "topicmaps-hitzeinderstadt-wuppertal",
+   "project": "hitzeinderstadt",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-hitzeinderstadt-wuppertal/",
+   "deployed": {
+    "at": "2026-12-01T11:13:07Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/hitzeinderstadt",
+    "url": "https://digital-twin-wuppertal-live.github.io/hitzeinderstadt/",
+    "deployed": {
+     "at": "2025-10-31T10:24:01Z",
+     "commit": "271264b709790d9549ef3fca44ef718497f93d80",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-kita-finder-wuppertal",
+   "project": "kita-finder",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-kita-finder-wuppertal/",
+   "deployed": {
+    "at": "2026-11-26T19:55:15Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/kita-finder",
+    "url": "https://digital-twin-wuppertal-live.github.io/kita-finder/",
+    "deployed": {
+     "at": "2026-05-11T17:55:39Z",
+     "commit": "2b1c1c727d03a8638f3669feb3c927ed0a021d35",
+     "title": "#645 hide temporary remove all drafts button"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-klimaorte-wuppertal",
+   "project": "klimaorte",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-klimaorte-wuppertal/",
+   "deployed": {
+    "at": "2026-11-26T19:52:13Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/klimaorte",
+    "url": "https://digital-twin-wuppertal-live.github.io/klimaorte/",
+    "deployed": {
+     "at": "2025-11-17T14:30:41Z",
+     "commit": "0d3061c4baae1439c060296d94762f31a2e0276c",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-kulturstadtplan",
+   "project": "kulturstadtplan",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-kulturstadtplan/",
+   "deployed": {
+    "at": "2026-11-26T19:54:50Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/kulturstadtplan",
+    "url": "https://digital-twin-wuppertal-live.github.io/kulturstadtplan/",
+    "deployed": {
+     "at": "2025-10-31T10:07:09Z",
+     "commit": "f81955473671a2cca0059ed5de11b1c3fd6c7f7c",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "lagis-desktop",
+   "project": "lagis-desktop",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
+   "deployed": {
+    "at": "2026-12-02T09:08:43Z",
+    "commit": "656b3d7cddea58393e390727fb691f1fe15baad2",
+    "title": "#804 fix live lagis e2e test"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/lagis-desktop",
+    "url": "https://digital-twin-wuppertal-live.github.io/lagis-desktop/",
+    "deployed": {
+     "at": "2026-12-02T11:18:23Z",
+     "commit": "a01e295ff98f034d0d35d762c489f3c280ce8b6d",
+     "title": "#877 use live verdis api in lagis"
+    }
+   }
+  },
+  {
+   "repo": "legals",
+   "project": "legals",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/legals/",
+   "deployed": {
+    "at": "2025-11-10T13:51:20Z",
+    "commit": "e13d6b106296d29cdf87c1daa747fa54867160ac",
+    "title": "Fix transitions (#449)"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/legals",
+    "url": "https://digital-twin-wuppertal-live.github.io/legals/",
+    "deployed": {
+     "at": "2025-11-04T06:40:45Z",
+     "commit": "0e219bb55d52711dfddc3ca3ca68962410ba37c9",
+     "title": "hide collapsible button in infobox when on mobile"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-luftmessstationen-wuppertal",
+   "project": "luftmessstationen",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-luftmessstationen-wuppertal/",
+   "deployed": {
+    "at": "2026-12-01T11:12:59Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/luftmessstationen",
+    "url": "https://digital-twin-wuppertal-live.github.io/luftmessstationen/",
+    "deployed": {
+     "at": "2025-11-17T13:56:10Z",
+     "commit": "d96d3a3987732ac317a0e2b17b9ea34e40a23dda",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "pm-remote",
+   "project": "pm-remote",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/pm-remote/",
+   "deployed": {
+    "at": "2026-11-25T19:48:43Z",
+    "commit": "31c3e9a39c216ae4d7b8a7a0339e675051ee1599",
+    "title": "Merge pull request #718 from cismet/feature/0711-add-panorama-viewer"
+   },
+   "live": null
+  },
+  {
+   "repo": "pm-remote-stable",
+   "project": "pm-remote",
+   "target": "stable",
+   "url": "https://carma-dev-deployments.github.io/pm-remote-stable/",
+   "deployed": {
+    "at": "2026-11-17T14:03:57Z",
+    "commit": "dfe7c54475f4a72b00bd199f12bf21df3e024a1e",
+    "title": "relay follower: take the presenter's traffic offset"
+   },
+   "live": null
+  },
+  {
+   "repo": "potenzialflaechen-online",
+   "project": "potenzialflaechen-online",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/potenzialflaechen-online/",
+   "deployed": {
+    "at": "2026-12-01T11:14:09Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/potenzialflaechen-online",
+    "url": "https://digital-twin-wuppertal-live.github.io/potenzialflaechen-online/",
+    "deployed": {
+     "at": "2026-05-12T16:18:02Z",
+     "commit": "b76ba82b36e2fcf157a26c83b18f744a45332ed0",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "rainhazard-emsdetten",
+   "project": "rainhazard-emsdetten",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazard-emsdetten/",
+   "deployed": {
+    "at": "2026-11-26T19:54:13Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-emsdetten"
+   }
+  },
+  {
+   "repo": "rainhazard-meschede",
+   "project": "rainhazard-meschede",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazard-meschede/",
+   "deployed": {
+    "at": "2026-11-26T19:51:52Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-meschede"
+   }
+  },
+  {
+   "repo": "rainhazardmap-euskirchen",
+   "project": "rainhazardmap-euskirchen",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-euskirchen/",
+   "deployed": {
+    "at": "2026-11-26T19:48:31Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-euskirchen"
+   }
+  },
+  {
+   "repo": "rainhazardmap-haltern",
+   "project": "rainhazardmap-haltern",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-haltern/",
+   "deployed": {
+    "at": "2026-12-01T11:10:05Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-haltern"
+   }
+  },
+  {
+   "repo": "rainhazardmap-huerth",
+   "project": "rainhazardmap-huerth",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-huerth/",
+   "deployed": {
+    "at": "2026-11-30T15:16:28Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-huerth"
+   }
+  },
+  {
+   "repo": "rainhazardmap-korschenbroich",
+   "project": "rainhazardmap-korschenbroich",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-korschenbroich/",
+   "deployed": {
+    "at": "2026-11-27T13:11:03Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-korschenbroich"
+   }
+  },
+  {
+   "repo": "rainhazardmap-mettmann",
+   "project": "rainhazardmap-mettmann",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-mettmann/",
+   "deployed": {
+    "at": "2026-11-27T13:11:15Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-mettmann"
+   }
+  },
+  {
+   "repo": "rainhazardmap-olpe",
+   "project": "rainhazardmap-olpe",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-olpe/",
+   "deployed": {
+    "at": "2026-11-30T15:13:21Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-olpe"
+   }
+  },
+  {
+   "repo": "rainhazardmap-paderborn",
+   "project": "rainhazardmap-paderborn",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-paderborn/",
+   "deployed": {
+    "at": "2026-11-26T19:53:23Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-paderborn"
+   }
+  },
+  {
+   "repo": "rainhazardmap-saarlouis",
+   "project": "rainhazardmap-saarlouis",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-saarlouis/",
+   "deployed": {
+    "at": "2026-11-30T15:12:15Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-rhm-saarlouis"
+   }
+  },
+  {
+   "repo": "rainhazardmap-tholey",
+   "project": "rainhazardmap-tholey",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-tholey/",
+   "deployed": {
+    "at": "2026-11-27T13:13:31Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-tholey"
+   }
+  },
+  {
+   "repo": "rainhazardmap-werl",
+   "project": "rainhazardmap-werl",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-werl/",
+   "deployed": {
+    "at": "2026-11-26T19:51:33Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-werl"
+   }
+  },
+  {
+   "repo": "rainhazardmap-wuppertal",
+   "project": "rainhazardmap-wuppertal",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
+   "deployed": {
+    "at": "2026-11-27T13:14:28Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/rainhazardmap",
+    "url": "https://digital-twin-wuppertal-live.github.io/rainhazardmap/",
+    "deployed": {
+     "at": "2025-10-31T10:21:47Z",
+     "commit": "8f20a972a26085d0c5138df7d6b6ac637b176819",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "rainhazardmap-xanten",
+   "project": "rainhazardmap-xanten",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/rainhazardmap-xanten/",
+   "deployed": {
+    "at": "2026-11-26T19:52:49Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-ais-xanten"
+   }
+  },
+  {
+   "repo": "solarpotentialmap-saarlouis",
+   "project": "solarpotentialmap-saarlouis",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/solarpotentialmap-saarlouis/",
+   "deployed": {
+    "at": "2026-11-27T13:12:11Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-solarpot-saarlouis"
+   }
+  },
+  {
+   "repo": "topicmaps-stadtplan-wuppertal",
+   "project": "stadtplan",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
+   "deployed": {
+    "at": "2026-11-30T15:19:42Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/stadtplan",
+    "url": "https://digital-twin-wuppertal-live.github.io/stadtplan/",
+    "deployed": {
+     "at": "2026-11-16T10:52:39Z",
+     "commit": "b6e41544fd5b274a6aea5ae6d41e67bb14c4cebd",
+     "title": "Update version.json based on patch"
+    }
+   }
+  },
+  {
+   "repo": "tz-baumbewirtschaftung",
+   "project": "tz-baumbewirtschaftung",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/tz-baumbewirtschaftung/",
+   "deployed": {
+    "at": "2026-11-30T15:15:11Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/tz-baumbewirtschaftung",
+    "url": "https://digital-twin-wuppertal-live.github.io/tz-baumbewirtschaftung/",
+    "deployed": {
+     "at": "2026-10-30T10:38:40Z",
+     "commit": "d230ac58637accfc00e6dbe22e340308e72f7c30",
+     "title": "fix(utils): avoid double slash in DAQ request URL"
+    }
+   }
+  },
+  {
+   "repo": "tz-leerstandsmanagement",
+   "project": "tz-leerstandsmanagement",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
+   "deployed": {
+    "at": "2026-11-30T15:18:22Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/tz-leerstandsmanagement",
+    "url": "https://digital-twin-wuppertal-live.github.io/tz-leerstandsmanagement/",
+    "deployed": {
+     "at": "2026-09-29T10:23:10Z",
+     "commit": "396dbd6248c925aa6d7fd8549949537951c420c1",
+     "title": "feat(tz-leerstandsmanagement): frame non-live databases, live on wunda-api"
+    }
+   }
+  },
+  {
+   "repo": "umweltalarm",
+   "project": "umweltalarm",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/umweltalarm/",
+   "deployed": {
+    "at": "2026-11-26T19:50:13Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/umweltalarm",
+    "url": "https://digital-twin-wuppertal-live.github.io/umweltalarm/",
+    "deployed": {
+     "at": "2026-05-12T16:15:55Z",
+     "commit": "7ad1a60aa8da7443c550d5c80a5ee443f940cc14",
+     "title": "update secondary info footer"
+    }
+   }
+  },
+  {
+   "repo": "verdis-desktop",
+   "project": "verdis-desktop",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/verdis-desktop/",
+   "deployed": {
+    "at": "2026-12-01T11:14:20Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/verdis-desktop",
+    "url": "https://digital-twin-wuppertal-live.github.io/verdis-desktop/",
+    "deployed": {
+     "at": "2026-04-21T09:39:24Z",
+     "commit": "ce840ebf23c836d7fdc2c56ed5361c2f4c64c599",
+     "title": "update verdis-dektop live deployment"
+    }
+   }
+  },
+  {
+   "repo": "verdis-online",
+   "project": "verdis-online",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/verdis-online/",
+   "deployed": {
+    "at": "2026-11-30T15:18:26Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "container",
+    "image": "cismet/carma-verdis-online"
+   }
+  },
+  {
+   "repo": "topicmaps-vorhabenkarte-wuppertal",
+   "project": "vorhabenkarte",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
+   "deployed": {
+    "at": "2026-12-02T09:08:37Z",
+    "commit": "656b3d7cddea58393e390727fb691f1fe15baad2",
+    "title": "#804 fix live lagis e2e test"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/vorhabenkarte",
+    "url": "https://digital-twin-wuppertal-live.github.io/vorhabenkarte/",
+    "deployed": {
+     "at": "2026-12-02T07:28:26Z",
+     "commit": "1c04a76e2508f20d0d260c413ab7615fc178b363",
+     "title": "ci: keep the PR preview overview on the org home page current"
+    }
+   }
+  },
+  {
+   "repo": "topicmaps-xandride",
+   "project": "x-and-ride",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-xandride/",
+   "deployed": {
+    "at": "2026-11-27T13:17:42Z",
+    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
+    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+   },
+   "live": {
+    "kind": "pages",
+    "repo": "digital-twin-wuppertal-live/xandride",
+    "url": "https://digital-twin-wuppertal-live.github.io/xandride/",
+    "deployed": {
+     "at": "2025-11-17T13:50:54Z",
+     "commit": "9d7890a69973018856a4a80e054a105864645b32",
+     "title": "Update version.json based on patch"
+    }
+   }
+  }
+ ],
+ "missing": [],
+ "others": [
+  {
+   "repo": "deployment-tests",
+   "url": "https://carma-dev-deployments.github.io/deployment-tests/"
+  },
+  {
+   "repo": "deployment_template",
+   "url": "https://carma-dev-deployments.github.io/deployment_template/"
+  },
+  {
+   "repo": "verdis-desktop-tmp",
+   "url": "https://carma-dev-deployments.github.io/verdis-desktop-tmp/"
+  },
+  {
+   "repo": "verkehrszeichenkataster-wuppertal",
+   "url": "https://carma-dev-deployments.github.io/verkehrszeichenkataster-wuppertal/"
+  }
+ ]
+}
