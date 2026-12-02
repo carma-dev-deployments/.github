@@ -1,6 +1,7 @@
 {
  "org": "carma-dev-deployments",
  "source": "cismet/carma",
+ "has_live": true,
  "deployments": [
   {
    "repo": "topicmaps-baederkarte-wuppertal",
