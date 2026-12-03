@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-02T13:24:28Z",
-    "commit": "010a7be0652d2a34a1f0650f7f07410823738863",
-    "title": "#879 allow mast-only code on new masts"
+    "at": "2026-12-03T09:21:08Z",
+    "commit": "0d9cab955b4efc898bf9e8eb79e55c1af63eb39a",
+    "title": "#881 keep AP selection after save"
    },
    "live": {
     "kind": "pages",
