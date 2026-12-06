@@ -807,9 +807,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-02T09:08:37Z",
-    "commit": "656b3d7cddea58393e390727fb691f1fe15baad2",
-    "title": "#804 fix live lagis e2e test"
+    "at": "2026-12-06T17:58:27Z",
+    "commit": "8fae020c4339fa064b6cf5821f3448c74d77a60b",
+    "title": "docs: ask for evidence in pull requests, move description to a comment when deploying"
    },
    "live": {
     "kind": "pages",
