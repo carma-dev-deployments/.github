@@ -816,10 +816,10 @@
     "repo": "digital-twin-wuppertal-live/vorhabenkarte",
     "url": "https://digital-twin-wuppertal-live.github.io/vorhabenkarte/",
     "deployed": {
-     "at": "2026-12-02T07:28:26Z",
-     "commit": "1c04a76e2508f20d0d260c413ab7615fc178b363",
-     "title": "ci: keep the PR preview overview on the org home page current",
-     "version": "1.1.0"
+     "at": "2026-12-06T20:57:20Z",
+     "commit": "8fae020c4339fa064b6cf5821f3448c74d77a60b",
+     "title": "docs: ask for evidence in pull requests, move description to a comment when deploying",
+     "version": "1.1.1"
     }
    }
   },
