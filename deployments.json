@@ -347,10 +347,10 @@
     "repo": "digital-twin-wuppertal-live/lagis-desktop",
     "url": "https://digital-twin-wuppertal-live.github.io/lagis-desktop/",
     "deployed": {
-     "at": "2026-12-02T11:18:23Z",
-     "commit": "a01e295ff98f034d0d35d762c489f3c280ce8b6d",
-     "title": "#877 use live verdis api in lagis",
-     "version": "1.11.1"
+     "at": "2026-12-08T12:59:39Z",
+     "commit": "1b0c8ffac283583af042cfff2c62a2466d76fa98",
+     "title": "rename to LagIS",
+     "version": "3.0.0"
     }
    }
   },
