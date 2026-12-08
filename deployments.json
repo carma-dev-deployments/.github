@@ -338,7 +338,7 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-08T12:25:50Z",
+    "at": "2026-12-08T12:41:36Z",
     "commit": "1b0c8ffac283583af042cfff2c62a2466d76fa98",
     "title": "rename to LagIS"
    },
