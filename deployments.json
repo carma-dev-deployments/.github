@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-08T09:06:24Z",
-    "commit": "eae7b8ea4a4fa21577c2e92c8a97e8e7efdad60a",
-    "title": "rename BelISDesktop to BelIS in the UI"
+    "at": "2026-12-08T10:59:44Z",
+    "commit": "f25a034f3735079f99ab151812245999d51cedf3",
+    "title": "Update version.json based on 4.0.0"
    },
    "live": {
     "kind": "pages",
