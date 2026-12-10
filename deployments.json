@@ -89,8 +89,8 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/cage-showcase/",
    "deployed": {
-    "at": "2026-12-10T18:30:31Z",
-    "commit": "1b6df7437aa6df50c3308709cf44c765c36a9aad",
+    "at": "2026-12-10T22:32:24Z",
+    "commit": "e2c23a7d8d1e45cfb0f2f349a3ff533ec965313a",
     "title": "Merge feature/00889-cage-showcase into dev"
    },
    "live": null
