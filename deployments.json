@@ -216,9 +216,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-01T11:19:47Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-10T10:59:51Z",
+    "commit": "db703ea27785c9a7c865ee32aa49fe9455ca7134",
+    "title": "fix(geoportal): PALM-4U cards state the simulated area as 1.2 x 1.2 km, not one square kilometre"
    },
    "live": {
     "kind": "pages",
@@ -338,9 +338,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-08T12:41:36Z",
-    "commit": "1b0c8ffac283583af042cfff2c62a2466d76fa98",
-    "title": "rename to LagIS"
+    "at": "2026-12-10T10:58:06Z",
+    "commit": "db703ea27785c9a7c865ee32aa49fe9455ca7134",
+    "title": "fix(geoportal): PALM-4U cards state the simulated area as 1.2 x 1.2 km, not one square kilometre"
    },
    "live": {
     "kind": "pages",
