@@ -84,6 +84,18 @@
    }
   },
   {
+   "repo": "cage-showcase",
+   "project": "cage-showcase",
+   "target": "dev",
+   "url": "https://carma-dev-deployments.github.io/cage-showcase/",
+   "deployed": {
+    "at": "2026-12-10T18:30:31Z",
+    "commit": "1b6df7437aa6df50c3308709cf44c765c36a9aad",
+    "title": "Merge feature/00889-cage-showcase into dev"
+   },
+   "live": null
+  },
+  {
    "repo": "topicmaps-e-auto-ladestationen-wuppertal",
    "project": "e-auto-ladestation",
    "target": "dev",
