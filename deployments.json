@@ -9,9 +9,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-baederkarte-wuppertal/",
    "deployed": {
-    "at": "2026-11-26T19:57:05Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:07:45Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-08T12:24:08Z",
-    "commit": "1b0c8ffac283583af042cfff2c62a2466d76fa98",
-    "title": "rename to LagIS"
+    "at": "2026-12-14T08:06:09Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -67,9 +67,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-bplan-auskunft-wuppertal/",
    "deployed": {
-    "at": "2026-11-26T19:49:05Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:05:29Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -101,9 +101,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-auto-ladestationen-wuppertal/",
    "deployed": {
-    "at": "2026-11-27T13:15:56Z",
-    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
-    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+    "at": "2026-12-14T08:04:53Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -123,9 +123,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-bikes/",
    "deployed": {
-    "at": "2026-11-30T15:21:12Z",
-    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
-    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+    "at": "2026-12-14T08:06:19Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -145,9 +145,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-ehrenamtskarte-wuppertal/",
    "deployed": {
-    "at": "2026-11-27T13:13:19Z",
-    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
-    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+    "at": "2026-12-14T08:14:18Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -162,9 +162,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-01T11:15:37Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:06:18Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -206,9 +206,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-01T11:17:36Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:05:34Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -228,9 +228,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-13T12:27:10Z",
-    "commit": "471a01e65bab2e4aff51e4c05cc61ba607a461cf",
-    "title": "fix(geoportal): glide onto the print area before collecting print layers"
+    "at": "2026-12-14T08:07:05Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -262,9 +262,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-hitzeinderstadt-wuppertal/",
    "deployed": {
-    "at": "2026-12-01T11:13:07Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:15:29Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -284,9 +284,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kita-finder-wuppertal/",
    "deployed": {
-    "at": "2026-11-26T19:55:15Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:08:00Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -306,9 +306,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-klimaorte-wuppertal/",
    "deployed": {
-    "at": "2026-11-26T19:52:13Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:08:46Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -328,9 +328,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kulturstadtplan/",
    "deployed": {
-    "at": "2026-11-26T19:54:50Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:08:14Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -350,9 +350,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-10T10:58:06Z",
-    "commit": "db703ea27785c9a7c865ee32aa49fe9455ca7134",
-    "title": "fix(geoportal): PALM-4U cards state the simulated area as 1.2 x 1.2 km, not one square kilometre"
+    "at": "2026-12-14T08:07:40Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -394,9 +394,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-luftmessstationen-wuppertal/",
    "deployed": {
-    "at": "2026-12-01T11:12:59Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:06:56Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -440,9 +440,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/potenzialflaechen-online/",
    "deployed": {
-    "at": "2026-12-01T11:14:09Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:07:22Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -462,9 +462,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazard-emsdetten/",
    "deployed": {
-    "at": "2026-11-26T19:54:13Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:03:54Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "container",
@@ -507,9 +507,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-haltern/",
    "deployed": {
-    "at": "2026-12-01T11:10:05Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:06:59Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "container",
@@ -582,9 +582,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-paderborn/",
    "deployed": {
-    "at": "2026-11-26T19:53:23Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:03:39Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "container",
@@ -664,9 +664,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-xanten/",
    "deployed": {
-    "at": "2026-11-26T19:52:49Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:03:54Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "container",
@@ -694,9 +694,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-11-30T15:19:42Z",
-    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
-    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+    "at": "2026-12-14T08:05:44Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -716,9 +716,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-baumbewirtschaftung/",
    "deployed": {
-    "at": "2026-11-30T15:15:11Z",
-    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
-    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+    "at": "2026-12-14T08:03:50Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -738,9 +738,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-07T14:07:25Z",
-    "commit": "04a35be3c502fcf0c0d9c80f7ffea52712406908",
-    "title": "#883 move http codes from messages to the report"
+    "at": "2026-12-14T08:04:16Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -782,9 +782,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/verdis-desktop/",
    "deployed": {
-    "at": "2026-12-01T11:14:20Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:08:34Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -819,9 +819,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-07T14:02:24Z",
-    "commit": "04a35be3c502fcf0c0d9c80f7ffea52712406908",
-    "title": "#883 move http codes from messages to the report"
+    "at": "2026-12-14T08:04:40Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
@@ -841,9 +841,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-xandride/",
    "deployed": {
-    "at": "2026-11-27T13:17:42Z",
-    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
-    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+    "at": "2026-12-14T08:07:53Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "pages",
