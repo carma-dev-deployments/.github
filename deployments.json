@@ -228,7 +228,7 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-15T07:06:36Z",
+    "at": "2026-12-15T08:31:19Z",
     "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
     "title": "Bind Vite dev servers to localhost by default"
    },
