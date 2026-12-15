@@ -9,9 +9,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-baederkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-14T08:07:45Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:02:46Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-14T11:46:29Z",
-    "commit": "f155c192876216595eadea98b9ad3f871cdcf245",
-    "title": "#894 add object attributes to aa csv export"
+    "at": "2026-12-15T07:08:39Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -162,9 +162,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-14T08:06:18Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:00:39Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -184,9 +184,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/fnp-inspektor-wuppertal/",
    "deployed": {
-    "at": "2026-11-26T19:55:44Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-15T07:02:55Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -228,9 +228,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-14T08:07:05Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:06:36Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -306,9 +306,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-klimaorte-wuppertal/",
    "deployed": {
-    "at": "2026-12-14T08:08:46Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:03:14Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -642,9 +642,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-11-27T13:14:28Z",
-    "commit": "31fafdb85ab18f61ce9c19a6a80a773fbba87e6b",
-    "title": "fix apple pencil taps page-wide (gazetteer list, layer button, map)"
+    "at": "2026-12-15T07:03:48Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -694,9 +694,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-14T08:05:44Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:05:02Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -716,9 +716,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-baumbewirtschaftung/",
    "deployed": {
-    "at": "2026-12-14T08:03:50Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:02:50Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -738,9 +738,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-14T08:04:16Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:06:44Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
@@ -819,9 +819,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-14T08:04:40Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T07:07:39Z",
+    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
+    "title": "Bind Vite dev servers to localhost by default"
    },
    "live": {
     "kind": "pages",
