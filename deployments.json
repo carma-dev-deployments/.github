@@ -9,9 +9,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-baederkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T07:02:46Z",
-    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
-    "title": "Bind Vite dev servers to localhost by default"
+    "at": "2026-12-17T16:49:45Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-15T11:50:32Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:46:51Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -53,9 +53,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-online/",
    "deployed": {
-    "at": "2026-12-15T11:49:28Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:52:28Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "same"
@@ -67,9 +67,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-bplan-auskunft-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T11:47:34Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:53:33Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -89,9 +89,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/cage-showcase/",
    "deployed": {
-    "at": "2026-12-11T06:37:20Z",
-    "commit": "e2c23a7d8d1e45cfb0f2f349a3ff533ec965313a",
-    "title": "Merge feature/00889-cage-showcase into dev"
+    "at": "2026-12-17T16:47:49Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": null
   },
@@ -101,9 +101,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-auto-ladestationen-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T11:46:58Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:50:52Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -123,9 +123,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-bikes/",
    "deployed": {
-    "at": "2026-12-15T11:48:40Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:48:54Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -145,9 +145,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-ehrenamtskarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-14T08:14:18Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-17T16:48:58Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -162,9 +162,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T07:00:39Z",
-    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
-    "title": "Bind Vite dev servers to localhost by default"
+    "at": "2026-12-17T16:49:09Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -184,9 +184,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/fnp-inspektor-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T11:46:14Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:46:09Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -206,9 +206,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-15T11:49:19Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:52:54Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -228,9 +228,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-15T11:51:43Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:52:05Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -262,9 +262,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-hitzeinderstadt-wuppertal/",
    "deployed": {
-    "at": "2026-12-14T08:15:29Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-17T16:51:35Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -284,9 +284,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kita-finder-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T11:48:06Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:51:08Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -306,9 +306,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-klimaorte-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T07:03:14Z",
-    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
-    "title": "Bind Vite dev servers to localhost by default"
+    "at": "2026-12-17T16:52:18Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -328,9 +328,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kulturstadtplan/",
    "deployed": {
-    "at": "2026-12-15T11:49:17Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:52:59Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -350,9 +350,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-15T11:51:08Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:46:32Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -372,9 +372,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/legals/",
    "deployed": {
-    "at": "2025-11-10T13:51:20Z",
-    "commit": "e13d6b106296d29cdf87c1daa747fa54867160ac",
-    "title": "Fix transitions (#449)"
+    "at": "2026-12-17T16:48:15Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -394,9 +394,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-luftmessstationen-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T11:47:34Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:45:52Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -416,9 +416,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/pm-remote/",
    "deployed": {
-    "at": "2026-11-25T19:48:43Z",
-    "commit": "31c3e9a39c216ae4d7b8a7a0339e675051ee1599",
-    "title": "Merge pull request #718 from cismet/feature/0711-add-panorama-viewer"
+    "at": "2026-12-17T16:45:29Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": null
   },
@@ -440,9 +440,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/potenzialflaechen-online/",
    "deployed": {
-    "at": "2026-12-15T11:48:07Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:51:15Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -462,9 +462,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazard-emsdetten/",
    "deployed": {
-    "at": "2026-12-15T11:42:16Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:51:36Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -477,9 +477,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazard-meschede/",
    "deployed": {
-    "at": "2026-12-15T11:41:56Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:46:08Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -492,9 +492,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-euskirchen/",
    "deployed": {
-    "at": "2026-12-15T11:44:00Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:46:32Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -507,9 +507,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-haltern/",
    "deployed": {
-    "at": "2026-12-15T11:42:22Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:45:51Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -522,9 +522,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-huerth/",
    "deployed": {
-    "at": "2026-12-15T11:42:41Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:49:05Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -537,9 +537,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-korschenbroich/",
    "deployed": {
-    "at": "2026-12-15T11:42:19Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:52:51Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -552,9 +552,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-mettmann/",
    "deployed": {
-    "at": "2026-12-15T11:43:59Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:49:14Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -567,9 +567,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-olpe/",
    "deployed": {
-    "at": "2026-12-15T11:44:55Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:50:19Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -582,9 +582,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-paderborn/",
    "deployed": {
-    "at": "2026-12-15T11:46:39Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:50:08Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -597,9 +597,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-saarlouis/",
    "deployed": {
-    "at": "2026-12-15T11:42:12Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:49:11Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -612,9 +612,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-tholey/",
    "deployed": {
-    "at": "2026-12-15T11:43:48Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:48:56Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -627,9 +627,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-werl/",
    "deployed": {
-    "at": "2026-12-15T11:45:01Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:46:14Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -642,9 +642,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T07:03:48Z",
-    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
-    "title": "Bind Vite dev servers to localhost by default"
+    "at": "2026-12-17T16:47:51Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -664,9 +664,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-xanten/",
    "deployed": {
-    "at": "2026-12-15T11:46:06Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:50:24Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -679,9 +679,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/solarpotentialmap-saarlouis/",
    "deployed": {
-    "at": "2026-12-15T11:44:21Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:45:50Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -694,9 +694,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T11:46:26Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:47:05Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -716,9 +716,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-baumbewirtschaftung/",
    "deployed": {
-    "at": "2026-12-15T11:44:43Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:51:24Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -738,9 +738,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-17T10:29:49Z",
-    "commit": "82f343508849f0de5e640ca7ec308c66ddf04799",
-    "title": "#896 shorten menu introduction and center fact tiles"
+    "at": "2026-12-17T16:46:09Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -760,9 +760,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/umweltalarm/",
    "deployed": {
-    "at": "2026-12-15T11:49:10Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:46:15Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -782,9 +782,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/verdis-desktop/",
    "deployed": {
-    "at": "2026-12-15T11:48:45Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:52:11Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -804,9 +804,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/verdis-online/",
    "deployed": {
-    "at": "2026-11-30T15:18:26Z",
-    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
-    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+    "at": "2026-12-17T16:51:40Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "container",
@@ -819,9 +819,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-15T11:47:59Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:51:56Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
@@ -841,9 +841,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-xandride/",
    "deployed": {
-    "at": "2026-12-15T11:47:15Z",
-    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
-    "title": "#890 improve mobile building datasheet"
+    "at": "2026-12-17T16:52:27Z",
+    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
+    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
    },
    "live": {
     "kind": "pages",
