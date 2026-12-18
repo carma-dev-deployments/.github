@@ -89,9 +89,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/cage-showcase/",
    "deployed": {
-    "at": "2026-12-17T16:47:49Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
+    "at": "2026-12-18T13:38:29Z",
+    "commit": "d4bc3462c48e357e58732c2f99553ad381451f8a",
+    "title": "feat(mapping-addons): free the tilt-shift miniature from cage under MIT"
    },
    "live": null
   },
