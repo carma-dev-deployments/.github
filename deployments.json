@@ -89,9 +89,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/cage-showcase/",
    "deployed": {
-    "at": "2026-12-18T13:38:29Z",
-    "commit": "d4bc3462c48e357e58732c2f99553ad381451f8a",
-    "title": "feat(mapping-addons): free the tilt-shift miniature from cage under MIT"
+    "at": "2026-12-18T15:34:53Z",
+    "commit": "ac50f49f7603325cd3eedad3ea22ee9bd0432eef",
+    "title": "feat(cage-showcase): English version under /en/"
    },
    "live": null
   },
