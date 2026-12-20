@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-20T16:14:28Z",
-    "commit": "e43137f9b4ff7f4ac71243ddd2623a6dc25b0346",
-    "title": "feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays"
+    "at": "2026-12-20T16:47:43Z",
+    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
+    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
    },
    "live": {
     "kind": "pages",
@@ -228,9 +228,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-20T16:12:55Z",
-    "commit": "e43137f9b4ff7f4ac71243ddd2623a6dc25b0346",
-    "title": "feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays"
+    "at": "2026-12-20T16:47:56Z",
+    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
+    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
    },
    "live": {
     "kind": "pages",
@@ -350,9 +350,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-20T16:14:07Z",
-    "commit": "e43137f9b4ff7f4ac71243ddd2623a6dc25b0346",
-    "title": "feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays"
+    "at": "2026-12-20T16:47:40Z",
+    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
+    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
    },
    "live": {
     "kind": "pages",
@@ -694,9 +694,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-20T16:13:15Z",
-    "commit": "e43137f9b4ff7f4ac71243ddd2623a6dc25b0346",
-    "title": "feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays"
+    "at": "2026-12-20T16:47:15Z",
+    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
+    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
    },
    "live": {
     "kind": "pages",
@@ -738,9 +738,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-20T16:11:05Z",
-    "commit": "e43137f9b4ff7f4ac71243ddd2623a6dc25b0346",
-    "title": "feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays"
+    "at": "2026-12-20T16:47:11Z",
+    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
+    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
    },
    "live": {
     "kind": "pages",
@@ -819,9 +819,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-20T16:12:22Z",
-    "commit": "e43137f9b4ff7f4ac71243ddd2623a6dc25b0346",
-    "title": "feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays"
+    "at": "2026-12-20T16:47:22Z",
+    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
+    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
    },
    "live": {
     "kind": "pages",
