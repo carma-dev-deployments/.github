@@ -228,9 +228,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-20T16:47:56Z",
-    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
-    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
+    "at": "2026-12-21T10:44:48Z",
+    "commit": "680fb9cb983939a3f4981e70b981bf5252be1278",
+    "title": "ci(pr-deployment): pass the PR description as an env variable"
    },
    "live": {
     "kind": "pages",
