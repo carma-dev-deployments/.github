@@ -250,9 +250,9 @@
    "target": "stable",
    "url": "https://carma-dev-deployments.github.io/geoportal-stable/",
    "deployed": {
-    "at": "2026-11-17T14:05:53Z",
-    "commit": "dfe7c54475f4a72b00bd199f12bf21df3e024a1e",
-    "title": "relay follower: take the presenter's traffic offset"
+    "at": "2026-12-26T16:25:35Z",
+    "commit": "f2fea03a215d56335378a62fa4dbf540f8503d33",
+    "title": "ci(deployment): create live/<app> with the next live deploy of an app"
    },
    "live": null
   },

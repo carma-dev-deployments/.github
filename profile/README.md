@@ -62,7 +62,7 @@ Deployed by hand with target `stable`, for demos that must not change with every
 
 | App | Deployed | carma commit | Live |
 |---|---|---|---|
-| [geoportal](https://carma-dev-deployments.github.io/geoportal-stable/) | 2026-11-17 15:05 | [`dfe7c54`](https://github.com/cismet/carma/commit/dfe7c54475f4a72b00bd199f12bf21df3e024a1e) relay follower: take the presenter's traffic offset |  |
+| [geoportal](https://carma-dev-deployments.github.io/geoportal-stable/) | 2026-12-26 17:25 | [`f2fea03`](https://github.com/cismet/carma/commit/f2fea03a215d56335378a62fa4dbf540f8503d33) ci(deployment): create live/<app> with the next live deploy of… |  |
 | [pm-remote](https://carma-dev-deployments.github.io/pm-remote-stable/) | 2026-11-17 15:03 | [`dfe7c54`](https://github.com/cismet/carma/commit/dfe7c54475f4a72b00bd199f12bf21df3e024a1e) relay follower: take the presenter's traffic offset |  |
 
 <details>
