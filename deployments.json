@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-26T17:44:41Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:56:12Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
@@ -162,9 +162,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-26T17:46:12Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:55:40Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
@@ -228,9 +228,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-26T17:39:31Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:55:36Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
@@ -350,9 +350,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-26T17:39:20Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:56:02Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
@@ -642,9 +642,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-26T17:42:28Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:56:04Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
@@ -694,9 +694,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-26T17:43:21Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:55:14Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
@@ -738,9 +738,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-26T17:44:16Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:55:20Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
@@ -819,9 +819,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-26T17:45:51Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:55:23Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "pages",
