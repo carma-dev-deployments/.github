@@ -162,9 +162,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-28T07:50:09Z",
-    "commit": "334409f52bfeeaf9d7bd39d129cef1132a256009",
-    "title": "Merge pull request #904 from cismet/feature/geoportal-instant-start"
+    "at": "2026-12-28T09:15:03Z",
+    "commit": "dc59f72324e1b1a99787f6c2289858e126ca5c26",
+    "title": "Merge pull request #792 from cismet/feature/00790-bug-fixing-on-the-annotations-addon"
    },
    "live": {
     "kind": "pages",
@@ -228,9 +228,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-28T07:47:10Z",
-    "commit": "334409f52bfeeaf9d7bd39d129cef1132a256009",
-    "title": "Merge pull request #904 from cismet/feature/geoportal-instant-start"
+    "at": "2026-12-28T09:14:52Z",
+    "commit": "dc59f72324e1b1a99787f6c2289858e126ca5c26",
+    "title": "Merge pull request #792 from cismet/feature/00790-bug-fixing-on-the-annotations-addon"
    },
    "live": {
     "kind": "pages",
@@ -642,9 +642,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-28T07:47:48Z",
-    "commit": "334409f52bfeeaf9d7bd39d129cef1132a256009",
-    "title": "Merge pull request #904 from cismet/feature/geoportal-instant-start"
+    "at": "2026-12-28T09:14:54Z",
+    "commit": "dc59f72324e1b1a99787f6c2289858e126ca5c26",
+    "title": "Merge pull request #792 from cismet/feature/00790-bug-fixing-on-the-annotations-addon"
    },
    "live": {
     "kind": "pages",
@@ -694,9 +694,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-28T07:51:33Z",
-    "commit": "334409f52bfeeaf9d7bd39d129cef1132a256009",
-    "title": "Merge pull request #904 from cismet/feature/geoportal-instant-start"
+    "at": "2026-12-28T09:14:52Z",
+    "commit": "dc59f72324e1b1a99787f6c2289858e126ca5c26",
+    "title": "Merge pull request #792 from cismet/feature/00790-bug-fixing-on-the-annotations-addon"
    },
    "live": {
     "kind": "pages",
