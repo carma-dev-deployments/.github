@@ -89,9 +89,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/cage-showcase/",
    "deployed": {
-    "at": "2026-12-29T12:23:53Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-29T14:02:27Z",
+    "commit": "24b4bf1716d396c17321dd41fa0fa947b36e2786",
+    "title": "chore(afterlife): retire the Ehrenamtskarte"
    },
    "live": null
   },
