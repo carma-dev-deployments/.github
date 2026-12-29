@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-29T12:24:46Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-29T14:51:01Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
@@ -145,9 +145,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T14:18:42Z",
-    "commit": "cd36859df9ee70fbd2e880c7e69d2d4afd24e265",
-    "title": "fix(envirometrics): open 3D links without the 2D base map"
+    "at": "2026-12-29T14:50:29Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
@@ -211,9 +211,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-29T12:23:07Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-29T14:50:49Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
@@ -333,9 +333,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-29T12:23:19Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-29T14:51:09Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
@@ -625,9 +625,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T14:18:01Z",
-    "commit": "cd36859df9ee70fbd2e880c7e69d2d4afd24e265",
-    "title": "fix(envirometrics): open 3D links without the 2D base map"
+    "at": "2026-12-29T14:50:57Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
@@ -802,9 +802,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:25:17Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-29T14:51:16Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
