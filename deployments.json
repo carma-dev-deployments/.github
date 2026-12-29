@@ -110,9 +110,9 @@
     "repo": "digital-twin-wuppertal-live/elektromobilitaet",
     "url": "https://digital-twin-wuppertal-live.github.io/elektromobilitaet/",
     "deployed": {
-     "at": "2025-11-17T13:48:49Z",
-     "commit": "cb13e69252cdb9600a7c4b8e9de94aaa472be9bf",
-     "title": "Update version.json based on patch",
+     "at": "2026-12-29T13:00:25Z",
+     "commit": "358d981aef0c28ef6105bad5764fc7d62c6fc6b0",
+     "title": "Merge the fix for stations without operator into live/e-auto-ladestation",
      "version": null
     }
    }
