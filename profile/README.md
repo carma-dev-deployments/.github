@@ -18,7 +18,6 @@ The apps of [cismet/carma](https://github.com/cismet/carma) as built from its `d
 | [cage-showcase](https://carma-dev-deployments.github.io/cage-showcase/) | 2026-12-29 13:23 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… |  |
 | [e-auto-ladestation](https://carma-dev-deployments.github.io/topicmaps-e-auto-ladestationen-wuppertal/) | 2026-12-29 13:55 | [`773033a`](https://github.com/cismet/carma/commit/773033a2b8255faa6ee131f2c31869ac94518fbf) fix(e-auto-ladestation): show the map when a station has no ope… | [live](https://digital-twin-wuppertal-live.github.io/elektromobilitaet/) 2026-12-29 |
 | [e-bikes](https://carma-dev-deployments.github.io/topicmaps-e-bikes/) | 2026-12-29 13:25 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… | [live](https://digital-twin-wuppertal-live.github.io/ebikes/) 2025-11-17 |
-| [ehrenamtskarte](https://carma-dev-deployments.github.io/topicmaps-ehrenamtskarte-wuppertal/) | 2026-12-29 13:22 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… | not deployed yet |
 | [floodingmap-wuppertal](https://carma-dev-deployments.github.io/floodingmap-wuppertal/) | 2026-12-29 13:24 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… | [live](https://digital-twin-wuppertal-live.github.io/floodingmap/) 2026-05-12 |
 | [fnp-inspektor](https://carma-dev-deployments.github.io/fnp-inspektor-wuppertal/) | 2026-12-29 13:22 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… | [live](https://digital-twin-wuppertal-live.github.io/fnp-inspektor/) 2026-06-17 |
 | [generic-topicmap](https://carma-dev-deployments.github.io/generic-topicmap/) | 2026-12-29 13:25 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… | [live](https://digital-twin-wuppertal-live.github.io/generic-topicmap/) 2026-04-07 |
@@ -66,10 +65,11 @@ Deployed by hand with target `stable`, for demos that must not change with every
 | [pm-remote](https://carma-dev-deployments.github.io/pm-remote-stable/) | 2026-11-17 15:03 | [`dfe7c54`](https://github.com/cismet/carma/commit/dfe7c54475f4a72b00bd199f12bf21df3e024a1e) relay follower: take the presenter's traffic offset |  |
 
 <details>
-<summary>4 other repositories, not deployed from carma</summary>
+<summary>5 other repositories, not deployed from carma</summary>
 
 - [deployment-tests](https://github.com/carma-dev-deployments/deployment-tests) ([page](https://carma-dev-deployments.github.io/deployment-tests/))
 - [deployment_template](https://github.com/carma-dev-deployments/deployment_template) ([page](https://carma-dev-deployments.github.io/deployment_template/))
+- [topicmaps-ehrenamtskarte-wuppertal](https://github.com/carma-dev-deployments/topicmaps-ehrenamtskarte-wuppertal) ([page](https://carma-dev-deployments.github.io/topicmaps-ehrenamtskarte-wuppertal/))
 - [verdis-desktop-tmp](https://github.com/carma-dev-deployments/verdis-desktop-tmp) ([page](https://carma-dev-deployments.github.io/verdis-desktop-tmp/))
 - [verkehrszeichenkataster-wuppertal](https://github.com/carma-dev-deployments/verkehrszeichenkataster-wuppertal) ([page](https://carma-dev-deployments.github.io/verkehrszeichenkataster-wuppertal/))
 

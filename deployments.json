@@ -140,23 +140,6 @@
    }
   },
   {
-   "repo": "topicmaps-ehrenamtskarte-wuppertal",
-   "project": "ehrenamtskarte",
-   "target": "dev",
-   "url": "https://carma-dev-deployments.github.io/topicmaps-ehrenamtskarte-wuppertal/",
-   "deployed": {
-    "at": "2026-12-29T12:22:56Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
-   },
-   "live": {
-    "kind": "pages",
-    "repo": "digital-twin-wuppertal-live/ehrenamtskarte",
-    "url": null,
-    "deployed": null
-   }
-  },
-  {
    "repo": "floodingmap-wuppertal",
    "project": "floodingmap-wuppertal",
    "target": "dev",
@@ -867,6 +850,10 @@
   {
    "repo": "deployment_template",
    "url": "https://carma-dev-deployments.github.io/deployment_template/"
+  },
+  {
+   "repo": "topicmaps-ehrenamtskarte-wuppertal",
+   "url": "https://carma-dev-deployments.github.io/topicmaps-ehrenamtskarte-wuppertal/"
   },
   {
    "repo": "verdis-desktop-tmp",
