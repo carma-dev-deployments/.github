@@ -677,9 +677,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T14:33:50Z",
-    "commit": "a03bc517b863c8d7464514bfbff107f63891b2ec",
-    "title": "feat(stadtplan): use the vector Stadtplan as default background"
+    "at": "2026-12-29T14:50:22Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
@@ -721,9 +721,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-29T12:24:35Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-29T14:49:31Z",
+    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
+    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
    },
    "live": {
     "kind": "pages",
