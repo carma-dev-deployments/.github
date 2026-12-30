@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-30T13:50:08Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:46:20Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
@@ -145,9 +145,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T13:50:06Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:47:12Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
@@ -211,9 +211,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-30T13:48:30Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:46:16Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
@@ -333,9 +333,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-30T13:48:42Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:46:17Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
@@ -625,9 +625,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T13:48:58Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:46:46Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
@@ -677,9 +677,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T13:48:49Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:46:40Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
@@ -721,9 +721,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-30T13:47:51Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:46:15Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
@@ -802,9 +802,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T13:48:47Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:46:39Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "pages",
