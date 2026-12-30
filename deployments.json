@@ -9,9 +9,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-baederkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:23:04Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:33:58Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-29T14:51:01Z",
-    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
-    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
+    "at": "2026-12-30T10:36:27Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -53,9 +53,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-online/",
    "deployed": {
-    "at": "2026-12-29T12:24:34Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:36:35Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "same"
@@ -67,9 +67,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-bplan-auskunft-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:23:05Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:13Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -101,9 +101,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-auto-ladestationen-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:55:13Z",
-    "commit": "773033a2b8255faa6ee131f2c31869ac94518fbf",
-    "title": "fix(e-auto-ladestation): show the map when a station has no operator"
+    "at": "2026-12-30T10:35:19Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -123,9 +123,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-bikes/",
    "deployed": {
-    "at": "2026-12-29T12:25:51Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:33:48Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -145,9 +145,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T15:33:26Z",
-    "commit": "00ed75051c40852527a66263807328db2791c70d",
-    "title": "Merge pull request #910 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host--stadtplan-assistant"
+    "at": "2026-12-30T10:36:15Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -167,9 +167,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/fnp-inspektor-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:22:36Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:15Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -189,9 +189,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-29T12:25:28Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:36Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -211,9 +211,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-29T15:33:46Z",
-    "commit": "00ed75051c40852527a66263807328db2791c70d",
-    "title": "Merge pull request #910 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host--stadtplan-assistant"
+    "at": "2026-12-30T10:36:26Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -245,9 +245,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-hitzeinderstadt-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:22:40Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:24Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -267,9 +267,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kita-finder-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:24:51Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:05Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -289,9 +289,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-klimaorte-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:26:25Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:56Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -311,9 +311,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kulturstadtplan/",
    "deployed": {
-    "at": "2026-12-29T12:25:02Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:33:39Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -333,9 +333,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-29T14:51:09Z",
-    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
-    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
+    "at": "2026-12-30T10:36:28Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -377,9 +377,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-luftmessstationen-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T12:25:32Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:55Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -423,9 +423,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/potenzialflaechen-online/",
    "deployed": {
-    "at": "2026-12-29T12:23:05Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:35Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -445,9 +445,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazard-emsdetten/",
    "deployed": {
-    "at": "2026-12-29T12:22:59Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:55Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -460,9 +460,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazard-meschede/",
    "deployed": {
-    "at": "2026-12-29T12:22:38Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:39Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -475,9 +475,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-euskirchen/",
    "deployed": {
-    "at": "2026-12-29T12:22:34Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:07Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -490,9 +490,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-haltern/",
    "deployed": {
-    "at": "2026-12-29T12:22:40Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:37:12Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -505,9 +505,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-huerth/",
    "deployed": {
-    "at": "2026-12-29T12:26:18Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:37:22Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -520,9 +520,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-korschenbroich/",
    "deployed": {
-    "at": "2026-12-29T12:22:35Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:52Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -535,9 +535,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-mettmann/",
    "deployed": {
-    "at": "2026-12-29T12:24:00Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:37:35Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -550,9 +550,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-olpe/",
    "deployed": {
-    "at": "2026-12-29T12:22:56Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:36:22Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -565,9 +565,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-paderborn/",
    "deployed": {
-    "at": "2026-12-29T12:26:23Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:36:10Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -580,9 +580,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-saarlouis/",
    "deployed": {
-    "at": "2026-12-29T12:26:02Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:36:59Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -595,9 +595,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-tholey/",
    "deployed": {
-    "at": "2026-12-29T12:26:14Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:12Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -610,9 +610,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-werl/",
    "deployed": {
-    "at": "2026-12-29T12:23:19Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:36:49Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -625,9 +625,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T15:33:59Z",
-    "commit": "00ed75051c40852527a66263807328db2791c70d",
-    "title": "Merge pull request #910 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host--stadtplan-assistant"
+    "at": "2026-12-30T10:35:47Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -647,9 +647,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-xanten/",
    "deployed": {
-    "at": "2026-12-29T12:22:57Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:37:15Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -662,9 +662,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/solarpotentialmap-saarlouis/",
    "deployed": {
-    "at": "2026-12-29T12:22:34Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:35:40Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "container",
@@ -677,9 +677,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T15:33:33Z",
-    "commit": "00ed75051c40852527a66263807328db2791c70d",
-    "title": "Merge pull request #910 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host--stadtplan-assistant"
+    "at": "2026-12-30T10:35:46Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -699,9 +699,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-baumbewirtschaftung/",
    "deployed": {
-    "at": "2026-12-29T12:24:16Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:19Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -721,9 +721,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-29T14:49:31Z",
-    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
-    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
+    "at": "2026-12-30T10:35:20Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -743,9 +743,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/umweltalarm/",
    "deployed": {
-    "at": "2026-12-29T12:24:36Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:36:43Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -765,9 +765,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/verdis-desktop/",
    "deployed": {
-    "at": "2026-12-29T12:24:48Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:37:34Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -802,9 +802,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-29T14:51:16Z",
-    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
-    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
+    "at": "2026-12-30T10:36:04Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
@@ -824,9 +824,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-xandride/",
    "deployed": {
-    "at": "2026-12-29T12:26:13Z",
-    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
-    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
+    "at": "2026-12-30T10:34:17Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "pages",
