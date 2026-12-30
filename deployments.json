@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2026-12-30T11:03:03Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:50:08Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
@@ -145,9 +145,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T11:01:19Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:50:06Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
@@ -211,9 +211,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-30T11:01:13Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:48:30Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
@@ -333,9 +333,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2026-12-30T11:00:29Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:48:42Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
@@ -625,9 +625,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T11:01:02Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:48:58Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
@@ -677,9 +677,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T11:01:34Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:48:49Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
@@ -721,9 +721,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2026-12-30T11:00:44Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:47:51Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
@@ -802,9 +802,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T11:02:02Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:48:47Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "pages",
