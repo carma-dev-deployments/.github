@@ -211,9 +211,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2026-12-30T17:50:33Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2026-12-30T17:55:52Z",
+    "commit": "d77bb7d3d6929a0dc9d4990b364b5f5291a4230f",
+    "title": "show LoD2 buildings half transparent while navigating"
    },
    "live": {
     "kind": "pages",
