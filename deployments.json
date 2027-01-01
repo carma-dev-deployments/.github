@@ -89,9 +89,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/cage-showcase/",
    "deployed": {
-    "at": "2026-12-30T11:02:18Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2027-01-01T16:47:40Z",
+    "commit": "1ac83f2db31f07d685819b262bad4eeedb83efb6",
+    "title": "fix(live-mirror): mirror the build scripts and the vitest config"
    },
    "live": null
   },
