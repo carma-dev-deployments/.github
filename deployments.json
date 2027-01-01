@@ -9,9 +9,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-baederkarte-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T17:48:40Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:10:38Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -31,9 +31,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-desktop/",
    "deployed": {
-    "at": "2027-01-01T13:43:19Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:08:32Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -53,9 +53,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/belis-online/",
    "deployed": {
-    "at": "2026-12-30T17:51:04Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:09:03Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "same"
@@ -67,9 +67,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-bplan-auskunft-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T17:49:26Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:10:31Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -101,9 +101,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-auto-ladestationen-wuppertal/",
    "deployed": {
-    "at": "2027-01-01T13:41:41Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:08:12Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -123,9 +123,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-e-bikes/",
    "deployed": {
-    "at": "2026-12-30T17:50:42Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:09:26Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -145,9 +145,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/floodingmap-wuppertal/",
    "deployed": {
-    "at": "2027-01-01T13:43:51Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:10:03Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -167,9 +167,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/fnp-inspektor-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T17:51:25Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:34Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -189,9 +189,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-30T17:49:13Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:20Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -211,9 +211,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/geoportal/",
    "deployed": {
-    "at": "2027-01-01T13:44:34Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:08:58Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -245,9 +245,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-hitzeinderstadt-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T17:51:59Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:05Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -267,9 +267,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kita-finder-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T17:49:48Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:47Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -289,9 +289,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-klimaorte-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T17:52:06Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:08:17Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -311,9 +311,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-kulturstadtplan/",
    "deployed": {
-    "at": "2026-12-30T17:49:10Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:10:40Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -333,9 +333,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/lagis-desktop/",
    "deployed": {
-    "at": "2027-01-01T13:44:21Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:08:31Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -377,9 +377,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-luftmessstationen-wuppertal/",
    "deployed": {
-    "at": "2026-12-30T17:49:29Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:00Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -423,9 +423,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/potenzialflaechen-online/",
    "deployed": {
-    "at": "2026-12-30T17:49:20Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:08:41Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -445,9 +445,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazard-emsdetten/",
    "deployed": {
-    "at": "2026-12-30T17:50:58Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:27Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -460,9 +460,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazard-meschede/",
    "deployed": {
-    "at": "2026-12-30T17:50:09Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:31Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -475,9 +475,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-euskirchen/",
    "deployed": {
-    "at": "2026-12-30T17:48:34Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:31Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -490,9 +490,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-haltern/",
    "deployed": {
-    "at": "2026-12-30T17:51:57Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:08:59Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -505,9 +505,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-huerth/",
    "deployed": {
-    "at": "2026-12-30T17:48:54Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:09:19Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -520,9 +520,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-korschenbroich/",
    "deployed": {
-    "at": "2026-12-30T17:50:19Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:09:22Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -535,9 +535,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-mettmann/",
    "deployed": {
-    "at": "2026-12-30T17:50:12Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:08Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -550,9 +550,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-olpe/",
    "deployed": {
-    "at": "2026-12-30T17:51:49Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:06:39Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -565,9 +565,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-paderborn/",
    "deployed": {
-    "at": "2026-12-30T17:48:44Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:08:50Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -580,9 +580,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-saarlouis/",
    "deployed": {
-    "at": "2026-12-30T17:51:45Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:25Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -595,9 +595,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-tholey/",
    "deployed": {
-    "at": "2026-12-30T17:51:15Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:09:39Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -610,9 +610,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-werl/",
    "deployed": {
-    "at": "2026-12-30T17:50:58Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:08:52Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -625,9 +625,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-wuppertal/",
    "deployed": {
-    "at": "2027-01-01T13:43:36Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:09:03Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -647,9 +647,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/rainhazardmap-xanten/",
    "deployed": {
-    "at": "2026-12-30T17:51:19Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:22Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -662,9 +662,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/solarpotentialmap-saarlouis/",
    "deployed": {
-    "at": "2026-12-30T17:49:47Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:04Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "container",
@@ -677,9 +677,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-stadtplan-wuppertal/",
    "deployed": {
-    "at": "2027-01-01T13:42:57Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:09:01Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -699,9 +699,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-baumbewirtschaftung/",
    "deployed": {
-    "at": "2026-12-30T17:48:41Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:07:03Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -721,9 +721,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/tz-leerstandsmanagement/",
    "deployed": {
-    "at": "2027-01-01T13:42:32Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:09:02Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -743,9 +743,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/umweltalarm/",
    "deployed": {
-    "at": "2026-12-30T17:52:12Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:09:55Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -765,9 +765,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/verdis-desktop/",
    "deployed": {
-    "at": "2026-12-30T17:51:07Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:10:29Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -802,9 +802,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-vorhabenkarte-wuppertal/",
    "deployed": {
-    "at": "2027-01-01T13:43:16Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:09:25Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
@@ -824,9 +824,9 @@
    "target": "dev",
    "url": "https://carma-dev-deployments.github.io/topicmaps-xandride/",
    "deployed": {
-    "at": "2026-12-30T17:50:48Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T14:09:13Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "pages",
